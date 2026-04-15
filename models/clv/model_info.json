@@ -1,0 +1,75 @@
+{
+  "best_model": "xgboost",
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary_avg",
+    "monetary_std",
+    "monetary_max",
+    "monetary_min",
+    "customer_tenure_days",
+    "r_score_num",
+    "f_score_num",
+    "m_score_num",
+    "rfm_total_score",
+    "avg_days_between_txn",
+    "std_days_between_txn",
+    "txn_per_day",
+    "txn_per_week",
+    "txn_per_month",
+    "unique_merchants",
+    "unique_mcc",
+    "unique_states",
+    "unique_cities",
+    "chip_txn_count",
+    "swipe_txn_count",
+    "online_txn_count",
+    "weekend_ratio",
+    "avg_hour",
+    "night_txn_count",
+    "error_count",
+    "chip_ratio",
+    "online_ratio",
+    "night_ratio",
+    "current_age",
+    "yearly_income",
+    "total_debt",
+    "credit_score",
+    "num_credit_cards",
+    "is_female",
+    "debt_to_income"
+  ],
+  "target": "monetary_total",
+  "log_transform": true,
+  "tier_thresholds": {
+    "platinum": 90,
+    "gold": 75,
+    "silver": 50
+  },
+  "metrics": {
+    "linear_regression": {
+      "mse": 20739071485.156975,
+      "rmse": 144010.6644841172,
+      "mae": 54238.18587423088,
+      "r2": 0.8108145536711877,
+      "mape": 8.13297285565047,
+      "median_absolute_error": 24580.97067981423
+    },
+    "random_forest": {
+      "mse": 7147471719.945291,
+      "rmse": 84542.7212712324,
+      "mae": 44815.28256258512,
+      "r2": 0.9347995097838306,
+      "mape": 7.645510447075596,
+      "median_absolute_error": 26207.20066647051
+    },
+    "xgboost": {
+      "mse": 3499925888.5216002,
+      "rmse": 59160.17147136746,
+      "mae": 34664.82220414958,
+      "r2": 0.9680730623928069,
+      "mape": 6.231538329288034,
+      "median_absolute_error": 21245.619687500177
+    }
+  }
+}

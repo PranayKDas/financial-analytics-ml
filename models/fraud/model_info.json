@@ -1,0 +1,29 @@
+{
+  "feature_names": [
+    "amount",
+    "amount_zscore",
+    "amount_ratio_to_avg",
+    "is_high_amount",
+    "is_negative",
+    "is_round_amount",
+    "txn_method_encoded",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "month",
+    "is_credit_card",
+    "card_has_chip",
+    "card_on_dark_web_flag",
+    "card_brand_encoded",
+    "credit_utilization_pct",
+    "recency_days",
+    "frequency",
+    "monetary_avg",
+    "unique_merchants",
+    "online_ratio",
+    "night_ratio",
+    "txn_per_month"
+  ],
+  "optimal_threshold_cost": 0.8500000000000003,
+  "optimal_threshold_f1": 0.8500000000000003
+}

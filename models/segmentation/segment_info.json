@@ -1,0 +1,24 @@
+{
+  "n_clusters": 4,
+  "segment_names": {
+    "0": "At Risk",
+    "1": "Frequent Buyers",
+    "2": "Frequent Buyers 2",
+    "3": "At Risk 2"
+  },
+  "features_used": [
+    "frequency",
+    "unique_merchants",
+    "chip_ratio",
+    "online_ratio",
+    "current_age",
+    "credit_score",
+    "yearly_income"
+  ],
+  "metrics": {
+    "kmeans_silhouette": 0.15308640787076336,
+    "kmeans_davies_bouldin": 1.7225720162193114,
+    "hierarchical_silhouette": 0.10448186612508979,
+    "hierarchical_davies_bouldin": 2.1236690217566543
+  }
+}
